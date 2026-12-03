@@ -59,7 +59,7 @@ window.ALBUM = {
   notas: {
     // Mes 1: 22 nov – 21 dic 2026
     "mes1-sem1-gael": "Sonrisa que me saca my love en cada momento💙✨❤️", "mes1-sem1-yeltzin": "huuevito lovee",
-    "mes1-sem2-gael": "", "mes1-sem2-yeltzin": "",
+    "mes1-sem2-gael": "SushiLove❤️✨💙", "mes1-sem2-yeltzin": "",
     "mes1-sem3-gael": "", "mes1-sem3-yeltzin": "",
     "mes1-sem4-gael": "", "mes1-sem4-yeltzin": "",
 
